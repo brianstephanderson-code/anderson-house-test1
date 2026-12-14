@@ -1,0 +1,9 @@
+MESSAGE_ID=dispatch-49240025008-62
+KIND=ORDER
+STATUS=CLOSED
+DISPOSITION=DONE
+MASTER_RECORD=hive/work/records/dispatch-49240025008-62.record
+SOURCE_ARCHIVE=hive/warehouse/communications/evidence/dispatch-49240025008-62/dispatch-49240025008-62.msg
+RETURN_ARCHIVES=hive/warehouse/communications/evidence/dispatch-49240025008-62/dispatch-49240025008-62.google.uplink
+CORRELATION_ID=dispatch-49240025008-62
+CLOSED_UTC=2026-12-14T08:18:12Z
