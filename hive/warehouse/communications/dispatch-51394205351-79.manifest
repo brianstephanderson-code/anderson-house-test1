@@ -1,0 +1,9 @@
+MESSAGE_ID=dispatch-51394205351-79
+KIND=ORDER
+STATUS=CLOSED
+DISPOSITION=DONE
+MASTER_RECORD=hive/work/records/dispatch-51394205351-79.record
+SOURCE_ARCHIVE=hive/warehouse/communications/evidence/dispatch-51394205351-79/dispatch-51394205351-79.msg
+RETURN_ARCHIVES=hive/warehouse/communications/evidence/dispatch-51394205351-79/dispatch-51394205351-79.aws.uplink
+CORRELATION_ID=dispatch-51394205351-79
+CLOSED_UTC=2026-12-23T17:43:17Z
